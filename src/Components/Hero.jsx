@@ -11,9 +11,11 @@ import Haven from "../assets/Haven.jpg";
 import Isabela from "../assets/Isabela.jpg";
 import Champions00 from "../assets/Champions00.jpg";
 import Newsletter from "../Components/Newsletter";
-import Photo34 from "../assets/Photo34.jpg";
+import Christmas from "../assets/Christmas.jpg";
 import John from "../assets/John.jpg";
 import Isabella1 from "../assets/Isabela1.jpg";
+import Christmas1 from "../assets/Christmas1.jpg"
+import Christmas2 from "../assets/Christmas2.jpg";
 
 import Photo1 from "../assets/Photo1.jpg";
 import Photo2 from "../assets/Photo2.jpg";
@@ -126,7 +128,10 @@ export default function Hero() {
         {/* ── Hero Banner ── */}
         <section
           className="relative overflow-hidden rounded-[32px] border border-white/20 shadow-[0_18px_60px_rgba(15,23,42,0.18)]"
-          style={{ background: "linear-gradient(135deg, #1F4E68 0%, #245d7c 55%, #1F4E68 100%)" }}
+          style={{
+            background:
+              "linear-gradient(135deg, #1F4E68 0%, #245d7c 55%, #1F4E68 100%)",
+          }}
         >
           <div className="absolute inset-0 opacity-20">
             <div className="absolute -top-24 -left-16 h-64 w-64 rounded-full bg-white blur-3xl" />
@@ -139,12 +144,11 @@ export default function Hero() {
                 Equip Students with School Essentials
               </h1>
               <p className="text-base sm:text-lg lg:text-xl mb-7 max-w-2xl mx-auto lg:mx-0 text-white/90 leading-relaxed">
-                Help 200+ children access essential school supplies. Your contribution creates lasting change.
+                Help 200+ children access essential school supplies. Your
+                contribution creates lasting change.
               </p>
               <Link to="/donate">
-                <button className="btn btn-secondary">
-                  DONATE NOW
-                </button>
+                <button className="btn btn-secondary">DONATE NOW</button>
               </Link>
             </div>
 
@@ -153,12 +157,218 @@ export default function Hero() {
                 <div className="absolute inset-0 rounded-full bg-white/30 blur-2xl scale-105" />
                 <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-[25rem] lg:h-[25rem] rounded-full overflow-hidden shadow-[0_18px_50px_rgba(0,0,0,0.25)] border-[10px] border-white/95">
                   <img
-                    src={Photo34}
+                    src={Christmas}
                     alt="Hero visual"
                     className="w-full h-full object-cover"
                   />
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CHRISTMAS & NEW YEAR FOUNDATION SECTION */}
+
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#063b2a] via-[#075437] to-[#092e25] py-20 px-5 md:px-12">
+          <style>{`
+    @keyframes badgeBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes badgeSway {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(9px); }
+    }
+
+    @keyframes bellSwing {
+      0%, 100% { transform: rotate(-15deg); }
+      50% { transform: rotate(15deg); }
+    }
+
+    @keyframes bellBounce {
+      0%, 100% { transform: translateY(0) rotate(-8deg); }
+      50% { transform: translateY(-15px) rotate(8deg); }
+    }
+
+    .badge-bounce {
+      animation: badgeBounce 2s ease-in-out infinite;
+    }
+
+    .badge-sway {
+      animation: badgeSway 2.5s ease-in-out infinite;
+    }
+
+    .bell-swing {
+      animation: bellSwing 1.5s ease-in-out infinite;
+      transform-origin: top center;
+    }
+
+    .bell-bounce {
+      animation: bellBounce 2s ease-in-out infinite;
+    }
+
+    .badge-delay-1 { animation-delay: 0.3s; }
+    .badge-delay-2 { animation-delay: 0.6s; }
+    .badge-delay-3 { animation-delay: 0.9s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .badge-bounce, .badge-sway, .bell-swing, .bell-bounce {
+        animation: none;
+      }
+    }
+  `}</style>
+
+          {/* Decorative background */}
+          <div
+            className="absolute inset-0 pointer-events-none opacity-20"
+            style={{
+              backgroundImage: "radial-gradient(#facc15 1px, transparent 1px)",
+              backgroundSize: "30px 30px",
+            }}
+          />
+
+          <div className="absolute -top-20 -left-20 text-8xl opacity-20">
+            🌺
+          </div>
+          <div className="absolute -bottom-16 -right-10 text-9xl opacity-20">
+            🌹
+          </div>
+          <div className="absolute top-10 right-1/4 text-4xl opacity-30">
+            ✨
+          </div>
+          <div className="absolute bottom-10 left-1/4 text-4xl opacity-30">
+            ❄️
+          </div>
+
+          {/* Animated Christmas bells */}
+          <div className="absolute top-8 left-8 text-4xl md:text-6xl bell-swing pointer-events-none">
+            🔔
+          </div>
+
+          <div className="absolute top-12 right-8 text-4xl md:text-6xl bell-bounce pointer-events-none">
+            🔔
+          </div>
+
+          <div className="absolute bottom-8 left-8 text-3xl bell-bounce badge-delay-2 pointer-events-none">
+            🔔
+          </div>
+
+          <div className="absolute bottom-8 right-8 text-3xl bell-swing badge-delay-1 pointer-events-none">
+            🔔
+          </div>
+
+          <div className="relative z-10 max-w-7xl mx-auto">
+            {/* Section heading */}
+            <div className="text-center mb-12">
+              <div className="flex flex-wrap justify-center gap-3 mb-6">
+                <span className="rounded-full bg-red-600 text-white px-5 py-2 text-xs md:text-sm font-bold shadow-lg tracking-wider badge-bounce">
+                  🎄 MERRY CHRISTMAS
+                </span>
+
+                <span className="rounded-full bg-amber-400 text-green-950 px-5 py-2 text-xs md:text-sm font-bold shadow-lg tracking-wider badge-sway badge-delay-1">
+                  ❤️ SEASON OF LOVE
+                </span>
+
+                <span className="rounded-full bg-white text-green-900 px-5 py-2 text-xs md:text-sm font-bold shadow-lg tracking-wider badge-bounce badge-delay-2">
+                  ✨ HAPPY NEW YEAR
+                </span>
+              </div>
+
+              <p className="text-amber-300 uppercase tracking-[0.3em] text-xs md:text-sm font-semibold mb-3">
+                Charlie Parker C. Global Foundation
+              </p>
+
+              <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+                A Season of <span className="text-amber-400">Love, Giving</span>{" "}
+                & Hope!
+              </h2>
+
+              <div className="w-24 h-1 bg-red-500 mx-auto mt-6 rounded-full" />
+            </div>
+
+            {/* Main content */}
+            <div className="grid grid-cols-1 lg:grid-cols-4 gap-7 items-center">
+              {/* LEFT IMAGE PLACEHOLDER */}
+              <div className="lg:col-span-1">
+                <div className="h-64 md:h-80 lg:h-[390px] rounded-3xl overflow-hidden border-4 border-amber-400/70 shadow-2xl bg-green-900/70">
+                  <img
+                    src={Christmas1}
+                    alt="Foundation spreading love and giving"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <p className="text-center text-amber-200 text-sm mt-3 font-medium">
+                  Spreading Love, Touching Lives ❤️
+                </p>
+              </div>
+
+              {/* CENTER TEXT */}
+              <div className="lg:col-span-2 text-center px-2 md:px-5">
+                <p className="text-white/95 text-base md:text-lg leading-8 mb-5">
+                  This is a season of love, kindness, and giving. At{" "}
+                  <strong className="text-amber-300">
+                    Charlie Parker C. Global Foundation
+                  </strong>
+                  , we believe that the true beauty of Christmas lies in sharing
+                  love, touching lives, and bringing hope to those who need it
+                  most.
+                </p>
+
+                <p className="text-white/90 text-base md:text-lg leading-8 mb-5">
+                  This festive season, we are reaching out to the less
+                  privileged and underserved members of our communities through
+                  acts of kindness, generosity, and compassion.
+                </p>
+
+                <p className="text-white/90 text-base md:text-lg leading-8 mb-5">
+                  As we spread love, restore hope, and create smiles, we invite
+                  you to stay connected with us and keep your eyes on our
+                  website for updates on our activities throughout this festive
+                  season.
+                </p>
+
+                <p className="text-amber-200 text-base md:text-lg leading-8 font-medium mb-8">
+                  Together, let's bring laughter, joy, and renewed hope to
+                  individuals and communities. Because every life matters, and
+                  every act of kindness makes a difference.
+                </p>
+
+                <div className="flex flex-wrap justify-center gap-3">
+                  <span className="bg-red-600 text-white px-5 py-3 rounded-full text-sm font-bold shadow-lg badge-bounce badge-delay-1">
+                    ❤️ Love in Action
+                  </span>
+
+                  <span className="bg-amber-400 text-green-950 px-5 py-3 rounded-full text-sm font-bold shadow-lg badge-sway badge-delay-2">
+                    🎁 Giving with Purpose
+                  </span>
+                </div>
+              </div>
+
+              {/* RIGHT IMAGE PLACEHOLDER */}
+              <div className="lg:col-span-1">
+                <div className="h-64 md:h-80 lg:h-[390px] rounded-3xl overflow-hidden border-4 border-amber-400/70 shadow-2xl bg-green-900/70">
+                  <img
+                    src={Christmas2}
+                    alt="Bringing smiles and hope to communities"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <p className="text-center text-amber-200 text-sm mt-3 font-medium">
+                  Bringing Smiles & Hope to Communities 🌟
+                </p>
+              </div>
+            </div>
+
+            {/* Bottom festive message */}
+            <div className="text-center mt-14 border-t border-amber-300/30 pt-8">
+              <p className="text-amber-300 text-lg md:text-2xl font-bold">
+                🎄 Merry Christmas & A Prosperous New Year! 🎆
+              </p>
+
+              <p className="text-white/70 text-sm mt-3 tracking-wide">
+                Charlie Parker C. Global Foundation — Making Humanity Matter.
+              </p>
             </div>
           </div>
         </section>
@@ -195,7 +405,8 @@ export default function Hero() {
                   Photos
                 </h2>
                 <p className="text-base text-gray-500 mt-1">
-                  Browse foundation moments in a smoother and more responsive gallery experience.
+                  Browse foundation moments in a smoother and more responsive
+                  gallery experience.
                 </p>
               </div>
 
@@ -249,7 +460,9 @@ export default function Hero() {
                   onClick={() => setStartIndex(idx)}
                   aria-label={`Go to photo set ${idx + 1}`}
                   className={`h-2.5 rounded-full transition-all duration-300 ${
-                    idx === startIndex ? "w-8 bg-gray-800" : "w-2.5 bg-gray-300 hover:bg-gray-400"
+                    idx === startIndex
+                      ? "w-8 bg-gray-800"
+                      : "w-2.5 bg-gray-300 hover:bg-gray-400"
                   }`}
                 />
               ))}
@@ -266,7 +479,9 @@ export default function Hero() {
           >
             <Card
               className="h-full rounded-[24px] border-0 shadow-[0_10px_28px_rgba(15,23,42,0.08)] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(15,23,42,0.14)] cursor-pointer"
-              style={{ background: "linear-gradient(135deg, #07A3B2 0%, #D9ECC7 100%)" }}
+              style={{
+                background: "linear-gradient(135deg, #07A3B2 0%, #D9ECC7 100%)",
+              }}
             >
               <CardContent className="p-5 sm:p-6 h-full flex flex-col justify-between">
                 <div>
@@ -299,7 +514,8 @@ export default function Hero() {
                     Reports
                   </span>
                   <p className="text-base text-gray-500 leading-relaxed">
-                    Transparent and detailed reports showcasing how donations are used.
+                    Transparent and detailed reports showcasing how donations
+                    are used.
                   </p>
                 </div>
 
@@ -319,7 +535,9 @@ export default function Hero() {
           >
             <Card
               className="h-full rounded-[24px] border-0 shadow-[0_10px_28px_rgba(15,23,42,0.08)] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(15,23,42,0.14)] cursor-pointer"
-              style={{ background: "linear-gradient(135deg, #07A3B2 0%, #D9ECC7 100%)" }}
+              style={{
+                background: "linear-gradient(135deg, #07A3B2 0%, #D9ECC7 100%)",
+              }}
             >
               <CardContent className="p-5 sm:p-6 h-full flex flex-col justify-between">
                 <div>
@@ -327,7 +545,8 @@ export default function Hero() {
                     Gallery
                   </span>
                   <p className="text-base text-gray-800 leading-relaxed">
-                    Browse a gallery of moments from our foundation&apos;s activities.
+                    Browse a gallery of moments from our foundation&apos;s
+                    activities.
                   </p>
                 </div>
 
@@ -351,18 +570,26 @@ export default function Hero() {
                 Disaster Response
               </h2>
               <p className="text-gray-700 leading-relaxed mb-4 text-base lg:text-lg">
-                Charlie Parker C. Global Foundation is committed to providing immediate and effective disaster response whenever crisis strikes. Our mission is to stand with affected families and communities in their most difficult moments.
+                Charlie Parker C. Global Foundation is committed to providing
+                immediate and effective disaster response whenever crisis
+                strikes. Our mission is to stand with affected families and
+                communities in their most difficult moments.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4 text-base lg:text-lg">
-                We deliver essential supplies, emergency food, clean water, and medical assistance to disaster zones. Beyond emergency relief, our foundation works with local partners to restore livelihoods, rebuild infrastructure, and strengthen community resilience against future crises.
+                We deliver essential supplies, emergency food, clean water, and
+                medical assistance to disaster zones. Beyond emergency relief,
+                our foundation works with local partners to restore livelihoods,
+                rebuild infrastructure, and strengthen community resilience
+                against future crises.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6 text-base lg:text-lg">
-                Every effort is made to not only meet immediate needs but also to ensure long-term recovery and healing. Together, we can bring hope, relief, and restoration to communities devastated by natural disasters and conflicts.
+                Every effort is made to not only meet immediate needs but also
+                to ensure long-term recovery and healing. Together, we can bring
+                hope, relief, and restoration to communities devastated by
+                natural disasters and conflicts.
               </p>
               <Link to="/disasters">
-                <button className="btn btn-primary">
-                  Learn More
-                </button>
+                <button className="btn btn-primary">Learn More</button>
               </Link>
             </div>
 
@@ -398,18 +625,22 @@ export default function Hero() {
                 Nonprofits Support
               </h2>
               <p className="text-gray-700 leading-relaxed mb-4 text-base lg:text-lg">
-                <strong>Charlie Parker C. Global Foundation</strong> proudly partners with nonprofits across the globe to amplify their impact and bring sustainable change to vulnerable communities.
+                <strong>Charlie Parker C. Global Foundation</strong> proudly
+                partners with nonprofits across the globe to amplify their
+                impact and bring sustainable change to vulnerable communities.
               </p>
               <p className="text-gray-700 leading-relaxed mb-4 text-base lg:text-lg">
-                Our nonprofit support initiatives include capacity building, fundraising assistance, training programs, and the provision of essential tools to strengthen local organizations.
+                Our nonprofit support initiatives include capacity building,
+                fundraising assistance, training programs, and the provision of
+                essential tools to strengthen local organizations.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6 text-base lg:text-lg">
-                Through these partnerships, we promote transparency, accountability, and shared learning — building a stronger foundation for tomorrow.
+                Through these partnerships, we promote transparency,
+                accountability, and shared learning — building a stronger
+                foundation for tomorrow.
               </p>
               <Link to="/nonprofits">
-                <button className="btn btn-primary">
-                  Learn More
-                </button>
+                <button className="btn btn-primary">Learn More</button>
               </Link>
             </div>
           </div>
@@ -467,12 +698,14 @@ export default function Hero() {
                 Become a Volunteer
               </h2>
               <p className="mb-6 leading-relaxed text-base lg:text-lg">
-                Volunteering is at the heart of everything we do. By giving your time, energy, and passion, you become part of a movement that brings hope and positive change to communities in need. Your commitment doesn't just impact others — it enriches your own life with purpose and fulfillment.
+                Volunteering is at the heart of everything we do. By giving your
+                time, energy, and passion, you become part of a movement that
+                brings hope and positive change to communities in need. Your
+                commitment doesn't just impact others — it enriches your own
+                life with purpose and fulfillment.
               </p>
               <Link to="/volunteer">
-                <button className="btn btn-primary">
-                  Join Us
-                </button>
+                <button className="btn btn-primary">Join Us</button>
               </Link>
             </div>
           </div>
@@ -486,20 +719,27 @@ export default function Hero() {
             Barka da zuwa Najeriya, Nnọọ na Naịjịrịa, Ẹ ku abo sí Nàìjíríà
           </h2>
           <h1 className="font-bold text-2xl sm:text-3xl md:text-5xl text-gray-900 leading-tight tracking-tight">
-            Fostering healing and championing justice for children, families, and communities throughout Nigeria.
+            Fostering healing and championing justice for children, families,
+            and communities throughout Nigeria.
           </h1>
           <p className="text-gray-700 text-base md:text-lg max-w-4xl mx-auto leading-relaxed">
-            Charlie Parker C. Global Foundation embraces Nigeria&apos;s rich culture, abundant natural wonders, and welcoming spirit. Through our restorative education, family-strengthening initiatives, protective care, and advocacy for justice, we provide the support and tools children need to heal, grow, and thrive.
+            Charlie Parker C. Global Foundation embraces Nigeria&apos;s rich
+            culture, abundant natural wonders, and welcoming spirit. Through our
+            restorative education, family-strengthening initiatives, protective
+            care, and advocacy for justice, we provide the support and tools
+            children need to heal, grow, and thrive.
           </p>
           <div>
-            <button className="btn btn-primary mt-4"
-             onClick={(e) =>
-    goToDonatePage(e, {
-      source: "reports",
-      campaign: "education",
-      label: "Help a Child Today",
-    })
-  }>
+            <button
+              className="btn btn-primary mt-4"
+              onClick={(e) =>
+                goToDonatePage(e, {
+                  source: "reports",
+                  campaign: "education",
+                  label: "Help a Child Today",
+                })
+              }
+            >
               Give Now
             </button>
           </div>
@@ -540,9 +780,17 @@ export default function Hero() {
                 Bringing families back together in love and hope
               </h2>
               <p className="text-base sm:text-lg leading-relaxed text-gray-800">
-                John, an 8-year-old boy, had been separated from his family for several months. During his time with{" "}
-                <strong>Charlie Parker C. Global Foundation</strong>, he received nurturing care, guidance, and support. After several months, he was joyfully reunited with his family and enrolled in a local school, beginning a new chapter filled with hope and stability.{" "}
-                <span className="font-semibold text-yellow-600">You can be a part of more transformative stories like John&apos;s.</span>
+                John, an 8-year-old boy, had been separated from his family for
+                several months. During his time with{" "}
+                <strong>Charlie Parker C. Global Foundation</strong>, he
+                received nurturing care, guidance, and support. After several
+                months, he was joyfully reunited with his family and enrolled in
+                a local school, beginning a new chapter filled with hope and
+                stability.{" "}
+                <span className="font-semibold text-yellow-600">
+                  You can be a part of more transformative stories like
+                  John&apos;s.
+                </span>
               </p>
             </div>
           </div>
@@ -553,7 +801,11 @@ export default function Hero() {
       <section className="px-4 sm:px-6 lg:px-8 pt-4 sm:pt-5">
         <div className="mx-auto max-w-[1600px]">
           <div className="relative w-full h-64 sm:h-80 lg:h-96 overflow-hidden rounded-[30px] shadow-[0_18px_50px_rgba(15,23,42,0.16)]">
-            <img src={Haven} alt="Safe Haven" className="w-full h-full object-cover" />
+            <img
+              src={Haven}
+              alt="Safe Haven"
+              className="w-full h-full object-cover"
+            />
             <div className="absolute inset-0 bg-black/20" />
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="relative px-4">
@@ -570,17 +822,22 @@ export default function Hero() {
       {/* ── Support Safe Havens ── */}
       <section className="bg-transparent py-8 sm:py-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center space-y-6 rounded-[30px] bg-gray-100 border border-black/5 px-5 sm:px-8 md:px-12 py-10 sm:py-14 shadow-[0_10px_35px_rgba(15,23,42,0.06)]">
-          <h3 className="italic text-orange-500 text-2xl sm:text-3xl">Support Safe Havens</h3>
+          <h3 className="italic text-orange-500 text-2xl sm:text-3xl">
+            Support Safe Havens
+          </h3>
           <h2 className="font-bold text-2xl sm:text-3xl md:text-4xl text-gray-900 leading-tight tracking-tight">
-            Through our Safe Haven programs, we strive for every child to grow up in a safe and loving family
+            Through our Safe Haven programs, we strive for every child to grow
+            up in a safe and loving family
           </h2>
           <p className="text-gray-700 text-base leading-relaxed max-w-4xl mx-auto">
-            "Safe Havens" are Charlie Parker C. Global Foundation&apos;s worldwide programs designed to strengthen families, provide protective care through residential homes and foster care, and advocate for justice. Your support plays a crucial role in the lives of vulnerable children, families, and communities.
+            "Safe Havens" are Charlie Parker C. Global Foundation&apos;s
+            worldwide programs designed to strengthen families, provide
+            protective care through residential homes and foster care, and
+            advocate for justice. Your support plays a crucial role in the lives
+            of vulnerable children, families, and communities.
           </p>
           <Link to="/donate">
-            <button className="btn btn-primary mt-6">
-              GIVE TO SAFE HAVEN
-            </button>
+            <button className="btn btn-primary mt-6">GIVE TO SAFE HAVEN</button>
           </Link>
         </div>
       </section>
@@ -590,17 +847,22 @@ export default function Hero() {
         <div className="mx-auto max-w-[1600px]">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10 py-10 sm:py-14 px-5 sm:px-6 lg:px-8 bg-gray-50 rounded-[30px] border border-black/5 shadow-[0_10px_35px_rgba(15,23,42,0.06)]">
             <div className="w-full lg:w-2/3 space-y-4 text-gray-700">
-              <h3 className="italic text-3xl sm:text-4xl text-blue-800">Powerful progress</h3>
+              <h3 className="italic text-3xl sm:text-4xl text-blue-800">
+                Powerful progress
+              </h3>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight">
                 Isabella&apos;s story
               </h2>
               <p className="text-base sm:text-lg leading-relaxed text-gray-700">
-                Meet Isabella, a young girl at <strong>Charlie Parker C. Global Foundation</strong> Academy in Nigeria! Isabella joined our school at the age of 8, unable to read or write. Today, Isabella is progressing to her final primary grade with determination, bringing her closer to her dream of becoming a medical doctor.
+                Meet Isabella, a young girl at{" "}
+                <strong>Charlie Parker C. Global Foundation</strong> Academy in
+                Nigeria! Isabella joined our school at the age of 8, unable to
+                read or write. Today, Isabella is progressing to her final
+                primary grade with determination, bringing her closer to her
+                dream of becoming a medical doctor.
               </p>
-              <Link to ="/donate">
-              <button className="btn btn-primary mt-4">
-                GIVE NOW
-              </button>
+              <Link to="/donate">
+                <button className="btn btn-primary mt-4">GIVE NOW</button>
               </Link>
             </div>
 
@@ -621,7 +883,11 @@ export default function Hero() {
       <section className="px-4 sm:px-6 lg:px-8 pt-4 sm:pt-5">
         <div className="mx-auto max-w-[1600px]">
           <div className="relative w-full h-64 sm:h-80 lg:h-96 overflow-hidden rounded-[30px] shadow-[0_18px_50px_rgba(15,23,42,0.16)]">
-            <img src={Champions00} alt="Student Champion" className="w-full h-full object-cover" />
+            <img
+              src={Champions00}
+              alt="Student Champion"
+              className="w-full h-full object-cover"
+            />
             <div className="absolute inset-0 bg-black/20" />
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="relative px-4">
@@ -638,12 +904,19 @@ export default function Hero() {
       {/* ── Support Students ── */}
       <section className="bg-transparent py-8 sm:py-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center space-y-6 rounded-[30px] bg-gray-200 border border-black/5 px-5 sm:px-8 md:px-12 py-10 sm:py-14 shadow-[0_10px_35px_rgba(15,23,42,0.06)]">
-          <h3 className="italic text-gray-700 text-2xl sm:text-3xl">Support students</h3>
+          <h3 className="italic text-gray-700 text-2xl sm:text-3xl">
+            Support students
+          </h3>
           <h2 className="font-bold text-2xl sm:text-3xl md:text-4xl text-gray-900 leading-tight tracking-tight">
-            <strong>Charlie Parker's C. Global Foundation</strong> provides a comprehensive, holistic care approach to nurture and support students in every community.
+            <strong>Charlie Parker's C. Global Foundation</strong> provides a
+            comprehensive, holistic care approach to nurture and support
+            students in every community.
           </h2>
           <p className="text-gray-700 text-base leading-relaxed max-w-4xl mx-auto">
-            Your support empowers students to enhance their academic, social, spiritual, and physical growth, while providing the educational tools they need to actively participate both inside and outside the classroom.
+            Your support empowers students to enhance their academic, social,
+            spiritual, and physical growth, while providing the educational
+            tools they need to actively participate both inside and outside the
+            classroom.
           </p>
           <Link to="/student-champion">
             <button className="btn btn-primary mt-6">
