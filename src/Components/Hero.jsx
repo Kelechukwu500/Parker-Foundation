@@ -492,12 +492,13 @@ export default function Hero() {
             </h2>
 
             <p className="text-gray-200 text-base md:text-xl max-w-2xl mx-auto leading-relaxed">
-              The food items listed below have been purchased for distribution
-              to the less privileged and vulnerable members of our community.
-              This initiative reflects our foundation’s commitment to spreading
-              love, demonstrating compassion, and providing meaningful support
-              to those in need during this festive season.&#x20; Together, we
-              are making a difference, one act of kindness at a time. ❤️
+              The video below showcases the food items purchased by our
+              foundation for distribution to less privileged and vulnerable
+              members of our community. This initiative reflects our commitment
+              to spreading love, demonstrating compassion, and providing
+              meaningful support to those in need during this festive season.
+              Together, we are making a difference, one act of kindness at a
+              time. ❤️
             </p>
           </div>
 
