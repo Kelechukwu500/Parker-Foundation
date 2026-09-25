@@ -11,7 +11,7 @@ import Haven from "../assets/Haven.jpg";
 import Isabela from "../assets/Isabela.jpg";
 import Champions00 from "../assets/Champions00.jpg";
 import Newsletter from "../Components/Newsletter";
-import Christmas from "../assets/Christmas.jpg";
+import Christmas0 from "../assets/Christmas0.jpg";
 import John from "../assets/John.jpg";
 import Isabella1 from "../assets/Isabela1.jpg";
 import Christmas1 from "../assets/Christmas1.jpg"
@@ -157,7 +157,7 @@ export default function Hero() {
                 <div className="absolute inset-0 rounded-full bg-white/30 blur-2xl scale-105" />
                 <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-[25rem] lg:h-[25rem] rounded-full overflow-hidden shadow-[0_18px_50px_rgba(0,0,0,0.25)] border-[10px] border-white/95">
                   <img
-                    src={Christmas}
+                    src={Christmas0}
                     alt="Hero visual"
                     className="w-full h-full object-cover"
                   />
@@ -322,10 +322,9 @@ export default function Hero() {
                 </p>
 
                 <p className="text-white/90 text-base md:text-lg leading-8 mb-5">
-                  As we spread love, restore hope, and create smiles, we invite
-                  you to stay connected with us and keep your eyes on our
-                  website for updates on our activities throughout this festive
-                  season.
+                  As we spread love, restore hope, and create smiles, stay tuned
+                  to our page for announcements on upcoming gift distributions,
+                  dates and locations.
                 </p>
 
                 <p className="text-amber-200 text-base md:text-lg leading-8 font-medium mb-8">
@@ -367,9 +366,197 @@ export default function Hero() {
               </p>
 
               <p className="text-white/70 text-sm mt-3 tracking-wide">
-                Charlie Parker C. Global Foundation — Making Humanity Matter.
+                Courtesy: Charlie Parker
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* CHRISTMAS VIDEO SECTION */}
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#032c20] via-[#075437] to-[#021c17] py-20 px-5 md:px-12">
+          {/* Christmas animations */}
+          <style>{`
+    @keyframes ornamentSwing {
+      0%, 100% { transform: rotate(-12deg); }
+      50% { transform: rotate(12deg); }
+    }
+
+    @keyframes bounceBadge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-13px); }
+    }
+
+    @keyframes floatSnow {
+      0% { transform: translateY(-20px) translateX(0); opacity: 0; }
+      20% { opacity: 0.8; }
+      100% { transform: translateY(250px) translateX(35px); opacity: 0; }
+    }
+
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 10px rgba(255,190,50,.2); }
+      50% { box-shadow: 0 0 30px rgba(255,190,50,.7); }
+    }
+
+    .christmas-ornament {
+      transform-origin: top center;
+      animation: ornamentSwing 3s ease-in-out infinite;
+    }
+
+    .christmas-bounce {
+      animation: bounceBadge 2.5s ease-in-out infinite;
+    }
+
+    .christmas-glow {
+      animation: glow 2s ease-in-out infinite;
+    }
+
+    .christmas-snow {
+      animation: floatSnow 6s linear infinite;
+    }
+  `}</style>
+
+          {/* Background decorations */}
+          <div className="absolute inset-0 pointer-events-none overflow-hidden">
+            <div className="absolute top-10 left-[8%] text-3xl christmas-snow">
+              ❄️
+            </div>
+            <div
+              className="absolute top-20 right-[12%] text-2xl christmas-snow"
+              style={{ animationDelay: "2s" }}
+            >
+              ❄
+            </div>
+            <div
+              className="absolute top-40 left-[45%] text-xl christmas-snow"
+              style={{ animationDelay: "3s" }}
+            >
+              ✦
+            </div>
+            <div
+              className="absolute bottom-10 right-[25%] text-3xl christmas-snow"
+              style={{ animationDelay: "1s" }}
+            >
+              ❄️
+            </div>
+
+            {/* Dangling Christmas ornaments */}
+            <div className="absolute top-0 left-[12%] flex flex-col items-center christmas-ornament">
+              <div className="w-[2px] h-12 bg-yellow-400"></div>
+              <div className="w-9 h-9 rounded-full bg-gradient-to-br from-red-300 via-red-600 to-red-950 border-2 border-yellow-400 shadow-lg"></div>
+            </div>
+
+            <div
+              className="absolute top-0 right-[15%] flex flex-col items-center christmas-ornament"
+              style={{ animationDelay: "1s" }}
+            >
+              <div className="w-[2px] h-16 bg-yellow-400"></div>
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-100 via-yellow-400 to-yellow-700 border-2 border-yellow-200 shadow-lg"></div>
+            </div>
+
+            <div
+              className="absolute top-0 left-[72%] flex flex-col items-center christmas-ornament"
+              style={{ animationDelay: "0.5s" }}
+            >
+              <div className="w-[2px] h-10 bg-red-300"></div>
+              <div className="w-7 h-7 rounded-full bg-gradient-to-br from-green-200 to-green-800 border-2 border-yellow-400"></div>
+            </div>
+          </div>
+
+          {/* Heading */}
+          <div className="relative z-10 max-w-4xl mx-auto text-center mb-12">
+            <div className="flex justify-center gap-3 mb-5">
+              <span className="christmas-bounce text-3xl">🎄</span>
+              <span
+                className="christmas-bounce text-3xl"
+                style={{ animationDelay: "0.3s" }}
+              >
+                🎁
+              </span>
+              <span
+                className="christmas-bounce text-3xl"
+                style={{ animationDelay: "0.6s" }}
+              >
+                🔔
+              </span>
+            </div>
+
+            <span className="inline-block bg-red-600/20 border border-red-400/50 text-yellow-300 px-5 py-2 rounded-full text-sm font-bold tracking-widest uppercase mb-5 christmas-glow">
+              ✨ Christmas Celebration ✨
+            </span>
+
+            <h2 className="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-5">
+              A Season of{" "}
+              <span className="text-yellow-400 italic">
+                Giving, Love & Hope
+              </span>
+            </h2>
+
+            <p className="text-gray-200 text-base md:text-xl max-w-2xl mx-auto leading-relaxed">
+              The food items listed below have been purchased for distribution
+              to the less privileged and vulnerable members of our community.
+              This initiative reflects our foundation’s commitment to spreading
+              love, demonstrating compassion, and providing meaningful support
+              to those in need during this festive season.&#x20; Together, we
+              are making a difference, one act of kindness at a time. ❤️
+            </p>
+          </div>
+
+          {/* Video container */}
+          <div className="relative z-10 max-w-5xl mx-auto">
+            {/* Floating badges */}
+            <div className="absolute -top-7 -left-4 md:-left-12 z-20 christmas-bounce">
+              <div className="bg-red-600 text-white font-extrabold px-5 py-3 rounded-full shadow-xl border-2 border-yellow-300 rotate-[-8deg]">
+                🎅 Merry Christmas!
+              </div>
+            </div>
+
+            <div
+              className="absolute -top-7 -right-4 md:-right-12 z-20 christmas-bounce"
+              style={{ animationDelay: "0.8s" }}
+            >
+              <div className="bg-yellow-400 text-green-950 font-extrabold px-5 py-3 rounded-full shadow-xl border-2 border-white rotate-[8deg]">
+                🎁 Season of Giving
+              </div>
+            </div>
+
+            {/* Video frame */}
+            <div className="relative rounded-[28px] md:rounded-[40px] p-2 md:p-3 bg-gradient-to-br from-yellow-300 via-red-500 to-yellow-500 shadow-[0_0_60px_rgba(255,190,50,0.2)]">
+              <div className="overflow-hidden rounded-[22px] md:rounded-[32px] bg-black border-4 border-[#073b2b]">
+                <video
+                  className="w-full aspect-video object-cover"
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster=""
+                >
+                  <source src="/ChristmasPackage.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+
+            {/* Bottom decoration */}
+            <div className="flex justify-center items-center gap-5 mt-9 flex-wrap">
+              <span className="text-3xl christmas-bounce">🔔</span>
+
+              <p className="text-yellow-300 font-semibold text-center text-lg md:text-xl italic">
+                Giving back, touching lives and inspiring hope.
+              </p>
+
+              <span
+                className="text-3xl christmas-bounce"
+                style={{ animationDelay: "0.5s" }}
+              >
+                🎄
+              </span>
+            </div>
+          </div>
+
+          {/* Closing message */}
+          <div className="relative z-10 text-center mt-12">
+            <p className="text-white/80 text-sm md:text-base">
+              Courtesy: Charlie Parker ❤️
+            </p>
           </div>
         </section>
 
@@ -955,4 +1142,4 @@ export default function Hero() {
       </section>
     </div>
   );
-}
+} 
