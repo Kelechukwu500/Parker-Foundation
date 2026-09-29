@@ -128,7 +128,7 @@ export default function Hero() {
       <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10 space-y-8 sm:space-y-10">
         {/* ── Happy New Year 2027 Hero Banner ── */}
         <section
-          className="relative isolate overflow-hidden rounded-[32px] border border-white/20 shadow-[0_18px_60px_rgba(15,23,42,0.22)] min-h-[750px] flex items-center justify-center"
+          className="relative isolate overflow-hidden rounded-[24px] sm:rounded-[30px] lg:rounded-[32px] border border-white/20 shadow-[0_18px_60px_rgba(15,23,42,0.22)] min-h-[560px] sm:min-h-[650px] lg:min-h-[750px] flex items-center justify-center"
           style={{
             backgroundImage: `url("${NewYear2027}")`,
             backgroundSize: "cover",
@@ -145,7 +145,7 @@ export default function Hero() {
 
     @keyframes badgeFloat {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-12px); }
+      50% { transform: translateY(-10px); }
     }
 
     @keyframes badgePulse {
@@ -187,14 +187,14 @@ export default function Hero() {
   `}</style>
 
           {/* Hanging New Year Badge 1 */}
-          <div className="absolute top-0 left-[8%] z-20 newyear-swing">
-            <div className="mx-auto h-10 w-[2px] bg-gradient-to-b from-yellow-200 to-yellow-500" />
+          <div className="absolute top-0 left-[5%] sm:left-[8%] z-20 newyear-swing">
+            <div className="mx-auto h-7 sm:h-10 w-[2px] bg-gradient-to-b from-yellow-200 to-yellow-500" />
 
-            <div className="newyear-pulse rounded-b-2xl rounded-t-lg border-2 border-yellow-300 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 px-4 py-3 text-center shadow-xl">
-              <span className="block text-xs font-black text-[#172b38]">
+            <div className="newyear-pulse rounded-b-xl sm:rounded-b-2xl rounded-t-lg border-2 border-yellow-300 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 px-2.5 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
+              <span className="block text-[10px] sm:text-xs font-black text-[#172b38]">
                 HELLO
               </span>
-              <span className="block text-sm font-extrabold text-white">
+              <span className="block text-xs sm:text-sm font-extrabold text-white">
                 2027!
               </span>
             </div>
@@ -202,60 +202,61 @@ export default function Hero() {
 
           {/* Hanging New Year Badge 2 */}
           <div
-            className="absolute top-0 right-[10%] z-20 newyear-swing"
+            className="absolute top-0 right-[5%] sm:right-[10%] z-20 newyear-swing"
             style={{ animationDelay: "1s" }}
           >
-            <div className="mx-auto h-14 w-[2px] bg-gradient-to-b from-red-200 to-red-500" />
+            <div className="mx-auto h-9 sm:h-14 w-[2px] bg-gradient-to-b from-red-200 to-red-500" />
 
-            <div className="rounded-b-2xl border-2 border-red-200 bg-gradient-to-br from-red-500 to-red-800 px-4 py-3 text-center shadow-xl">
-              <span className="block text-xl">🎉</span>
-              <span className="text-xs font-extrabold text-white">
+            <div className="rounded-b-xl sm:rounded-b-2xl border-2 border-red-200 bg-gradient-to-br from-red-500 to-red-800 px-2.5 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
+              <span className="block text-base sm:text-xl">🎉</span>
+              <span className="text-[9px] sm:text-xs font-extrabold text-white">
                 NEW YEAR
               </span>
             </div>
           </div>
 
           {/* Floating festive decorations */}
-          <div className="absolute right-[5%] top-[42%] text-3xl newyear-float pointer-events-none">
+          <div className="absolute right-[5%] sm:right-[5%] top-[35%] text-xl sm:text-3xl newyear-float pointer-events-none">
             ✨
           </div>
 
           <div
-            className="absolute bottom-[15%] left-[5%] text-3xl newyear-float pointer-events-none"
+            className="absolute bottom-[25%] sm:bottom-[15%] left-[5%] text-xl sm:text-3xl newyear-float pointer-events-none"
             style={{ animationDelay: "1.5s" }}
           >
             ⭐
           </div>
 
-          <div className="absolute right-[35%] bottom-[12%] text-2xl newyear-sparkle pointer-events-none">
+          <div className="absolute right-[35%] bottom-[22%] sm:bottom-[12%] text-lg sm:text-2xl newyear-sparkle pointer-events-none">
             ✨
           </div>
 
           <div
-            className="absolute left-[45%] top-[18%] text-xl newyear-sparkle pointer-events-none"
+            className="absolute left-[45%] top-[18%] text-sm sm:text-xl newyear-sparkle pointer-events-none"
             style={{ animationDelay: "1s" }}
           >
             ✨
           </div>
 
-          {/* Foundation branding badge */}
-          <div className="absolute bottom-5 left-5 sm:bottom-7 sm:left-7 z-20 newyear-float">
-            <div className="rounded-xl border border-yellow-300/70 bg-[#062d32]/85 backdrop-blur-md px-4 py-3 shadow-xl">
-              <p className="text-xs sm:text-sm font-extrabold tracking-widest text-yellow-300 uppercase">
-                Charlie Parker C.
-              </p>
-              <p className="text-[10px] sm:text-xs font-semibold tracking-[0.2em] text-white uppercase mt-1">
-                Global Foundation
-              </p>
+          {/* Bottom branding and Donate button */}
+          <div className="absolute bottom-4 sm:bottom-6 lg:bottom-7 left-3 right-3 sm:left-5 sm:right-5 lg:left-7 lg:right-7 z-30 flex flex-col sm:flex-row items-center sm:items-end justify-between gap-3 sm:gap-4">
+            {/* Foundation branding badge */}
+            <div className="newyear-float w-fit max-w-full">
+              <div className="rounded-lg sm:rounded-xl border border-yellow-300/70 bg-[#062d32]/85 backdrop-blur-md px-3 sm:px-4 py-2 sm:py-3 shadow-xl text-center sm:text-left">
+                <p className="text-[10px] sm:text-sm font-extrabold tracking-widest text-yellow-300 uppercase">
+                  Charlie Parker C.
+                </p>
+                <p className="text-[9px] sm:text-xs font-semibold tracking-[0.15em] sm:tracking-[0.2em] text-white uppercase mt-1">
+                  Global Foundation
+                </p>
+              </div>
             </div>
-          </div>
 
-          {/* Donate Now Button */}
-          <div className="absolute bottom-5 right-5 sm:bottom-7 sm:right-7 z-30">
-            <Link to="/donate">
+            {/* Donate Now Button */}
+            <Link to="/donate" className="shrink-0">
               <button
                 type="button"
-                className="btn btn-secondary hover:scale-105 transition-transform duration-300 shadow-xl"
+                className="btn btn-secondary text-xs sm:text-sm px-4 sm:px-5 py-2 sm:py-3 hover:scale-105 transition-transform duration-300 shadow-xl"
               >
                 DONATE NOW ❤️
               </button>
@@ -1036,8 +1037,6 @@ export default function Hero() {
           </div>
         </div>
       </section>
-
-      
     </div>
   );
 }  
