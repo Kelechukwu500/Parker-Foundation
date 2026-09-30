@@ -14,8 +14,8 @@ import Newsletter from "../Components/Newsletter";
 import Christmas0 from "../assets/Christmas0.jpg";
 import John from "../assets/John.jpg";
 import Isabella1 from "../assets/Isabela1.jpg";
-import Christmas1 from "../assets/Christmas1.jpg"
-import Christmas2 from "../assets/Christmas2.jpg";
+import Photo34 from "../assets/Photo34.jpg"
+
 
 import Photo1 from "../assets/Photo1.jpg";
 import Photo2 from "../assets/Photo2.jpg";
@@ -44,7 +44,7 @@ import Photo28 from "../assets/Photo28.jpg";
 import Photo29 from "../assets/Photo29.jpg";
 import Photo30 from "../assets/Photo30.jpg";
 import Photo31 from "../assets/Photo31.jpg";
-import NewYear2027 from "../assets/NewYear.jpg";
+
 
 import { goToDonatePage } from "../lib/donate";
 
@@ -126,16 +126,8 @@ export default function Hero() {
       `}</style>
 
       <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10 space-y-8 sm:space-y-10">
-        {/* ── Happy New Year 2027 Hero Banner ── */}
-        <section
-          className="relative isolate overflow-hidden rounded-[24px] sm:rounded-[30px] lg:rounded-[32px] border border-white/20 shadow-[0_18px_60px_rgba(15,23,42,0.22)] min-h-[560px] sm:min-h-[650px] lg:min-h-[750px] flex items-center justify-center"
-          style={{
-            backgroundImage: `url("${NewYear2027}")`,
-            backgroundSize: "cover",
-            backgroundPosition: "center 30%",
-            backgroundRepeat: "no-repeat",
-          }}
-        >
+        {/* ── Happy New Year 2027 Hero Section ── */}
+        <section className="relative isolate overflow-hidden rounded-[24px] sm:rounded-[32px] border border-[#D4AF37]/40 bg-gradient-to-br from-[#C9A227] via-[#29205e] to-[#C9A227] shadow-[0_18px_60px_rgba(15,23,42,0.25)] px-5 py-16 sm:px-8 sm:py-20 lg:px-14 lg:py-24">
           {/* Animation styles */}
           <style>{`
     @keyframes badgeSwing {
@@ -145,27 +137,22 @@ export default function Hero() {
 
     @keyframes badgeFloat {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
+      50% { transform: translateY(-12px); }
     }
 
     @keyframes badgePulse {
-      0%, 100% {
-        box-shadow: 0 0 12px rgba(255, 196, 64, 0.25);
-      }
-      50% {
-        box-shadow: 0 0 28px rgba(255, 196, 64, 0.65);
-      }
+      0%, 100% { box-shadow: 0 0 12px rgba(255,196,64,0.25); }
+      50% { box-shadow: 0 0 28px rgba(255,196,64,0.65); }
     }
 
     @keyframes sparkle {
-      0%, 100% {
-        opacity: 0.35;
-        transform: scale(0.8);
-      }
-      50% {
-        opacity: 1;
-        transform: scale(1.2);
-      }
+      0%, 100% { opacity: 0.35; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    @keyframes newYearGlow {
+      0%, 100% { text-shadow: 0 0 10px rgba(255,215,0,0.2); }
+      50% { text-shadow: 0 0 25px rgba(255,215,0,0.8); }
     }
 
     .newyear-swing {
@@ -184,17 +171,42 @@ export default function Hero() {
     .newyear-sparkle {
       animation: sparkle 2s ease-in-out infinite;
     }
+
+    .newyear-glow {
+      animation: newYearGlow 3s ease-in-out infinite;
+    }
+
+    .newyear-card {
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .newyear-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(255,215,0,.8);
+      box-shadow: 0 18px 35px rgba(0,0,0,.25);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .newyear-swing, .newyear-float, .newyear-pulse,
+      .newyear-sparkle, .newyear-glow {
+        animation: none;
+      }
+      .newyear-card { transition: none; }
+    }
   `}</style>
 
-          {/* Hanging New Year Badge 1 */}
-          <div className="absolute top-0 left-[5%] sm:left-[8%] z-20 newyear-swing">
-            <div className="mx-auto h-7 sm:h-10 w-[2px] bg-gradient-to-b from-yellow-200 to-yellow-500" />
+          {/* Background decorative elements */}
+          <div className="absolute -top-20 -right-20 h-64 w-64 rounded-full bg-purple-500/20 blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-yellow-500/10 blur-3xl pointer-events-none" />
 
-            <div className="newyear-pulse rounded-b-xl sm:rounded-b-2xl rounded-t-lg border-2 border-yellow-300 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 px-2.5 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
+          {/* Hanging New Year Badge 1 */}
+          <div className="absolute top-0 left-[7%] z-20 newyear-swing">
+            <div className="mx-auto h-8 sm:h-12 w-[2px] bg-gradient-to-b from-yellow-200 to-yellow-500" />
+            <div className="newyear-pulse rounded-b-xl border-2 border-yellow-300 bg-gradient-to-br from-yellow-300 via-yellow-500 to-yellow-700 px-3 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
               <span className="block text-[10px] sm:text-xs font-black text-[#172b38]">
                 HELLO
               </span>
-              <span className="block text-xs sm:text-sm font-extrabold text-white">
+              <span className="block text-sm sm:text-base font-extrabold text-white">
                 2027!
               </span>
             </div>
@@ -202,12 +214,11 @@ export default function Hero() {
 
           {/* Hanging New Year Badge 2 */}
           <div
-            className="absolute top-0 right-[5%] sm:right-[10%] z-20 newyear-swing"
+            className="absolute top-0 right-[7%] z-20 newyear-swing"
             style={{ animationDelay: "1s" }}
           >
-            <div className="mx-auto h-9 sm:h-14 w-[2px] bg-gradient-to-b from-red-200 to-red-500" />
-
-            <div className="rounded-b-xl sm:rounded-b-2xl border-2 border-red-200 bg-gradient-to-br from-red-500 to-red-800 px-2.5 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
+            <div className="mx-auto h-10 sm:h-14 w-[2px] bg-gradient-to-b from-red-200 to-red-500" />
+            <div className="rounded-b-xl border-2 border-red-200 bg-gradient-to-br from-red-500 to-red-800 px-3 sm:px-4 py-2 sm:py-3 text-center shadow-xl">
               <span className="block text-base sm:text-xl">🎉</span>
               <span className="text-[9px] sm:text-xs font-extrabold text-white">
                 NEW YEAR
@@ -215,52 +226,253 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Floating festive decorations */}
-          <div className="absolute right-[5%] sm:right-[5%] top-[35%] text-xl sm:text-3xl newyear-float pointer-events-none">
+          {/* Floating sparkles */}
+          <div className="absolute top-[25%] left-[3%] text-xl sm:text-3xl newyear-float pointer-events-none">
             ✨
           </div>
-
           <div
-            className="absolute bottom-[25%] sm:bottom-[15%] left-[5%] text-xl sm:text-3xl newyear-float pointer-events-none"
-            style={{ animationDelay: "1.5s" }}
+            className="absolute top-[45%] right-[3%] text-xl sm:text-3xl newyear-float pointer-events-none"
+            style={{ animationDelay: "1s" }}
           >
             ⭐
           </div>
-
-          <div className="absolute right-[35%] bottom-[22%] sm:bottom-[12%] text-lg sm:text-2xl newyear-sparkle pointer-events-none">
+          <div className="absolute bottom-[12%] left-[45%] text-xl newyear-sparkle pointer-events-none">
             ✨
           </div>
-
           <div
-            className="absolute left-[45%] top-[18%] text-sm sm:text-xl newyear-sparkle pointer-events-none"
+            className="absolute top-[15%] left-[48%] text-lg newyear-sparkle pointer-events-none"
             style={{ animationDelay: "1s" }}
           >
-            ✨
+            ✦
           </div>
 
-          {/* Bottom branding and Donate button */}
-          <div className="absolute bottom-4 sm:bottom-6 lg:bottom-7 left-3 right-3 sm:left-5 sm:right-5 lg:left-7 lg:right-7 z-30 flex flex-col sm:flex-row items-center sm:items-end justify-between gap-3 sm:gap-4">
-            {/* Foundation branding badge */}
-            <div className="newyear-float w-fit max-w-full">
-              <div className="rounded-lg sm:rounded-xl border border-yellow-300/70 bg-[#062d32]/85 backdrop-blur-md px-3 sm:px-4 py-2 sm:py-3 shadow-xl text-center sm:text-left">
-                <p className="text-[10px] sm:text-sm font-extrabold tracking-widest text-yellow-300 uppercase">
+          {/* Main content */}
+          <div className="relative z-10 mx-auto max-w-[1350px] grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-14">
+            {/* Left: New Year write-up */}
+            <div className="text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 rounded-full border border-yellow-300/40 bg-yellow-400/10 px-4 py-2 mb-5">
+                <span className="text-yellow-300">✨</span>
+                <span className="text-xs sm:text-sm font-bold tracking-widest text-yellow-300 uppercase">
+                  A New Year of Hope
+                </span>
+              </div>
+
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight text-white">
+                Happy
+                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-yellow-500 to-orange-400 newyear-glow">
+                  New Year
+                </span>
+                <span className="block text-5xl sm:text-6xl lg:text-7xl text-[#D4AF37]">
+                  2027!
+                </span>
+              </h1>
+
+              <div className="mt-5 mb-5 mx-auto lg:mx-0 h-1 w-24 rounded-full bg-gradient-to-r from-yellow-300 to-orange-500" />
+
+              <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-yellow-200">
+                A New Year. A New Hope. Greater Possibilities.
+              </h2>
+
+              <p className="mt-5 text-sm sm:text-base lg:text-lg leading-relaxed text-white/85">
+                As we welcome 2027, Charlie Parker C. Global Foundation wishes
+                you and your loved ones a year filled with peace, joy, good
+                health, renewed hope and abundant blessings.
+              </p>
+
+              <p className="mt-4 text-sm sm:text-base leading-relaxed text-white/75">
+                May this new year inspire us to give more, care more and make a
+                meaningful difference in the lives of others. Our commitment to
+                empowering lives, supporting vulnerable communities and creating
+                lasting positive change remains stronger than ever.
+              </p>
+
+              <p className="mt-5 text-base sm:text-lg font-bold text-[#FFD700]">
+                Together, let's make 2027 a year of compassion, generosity and
+                greater impact. ❤️
+              </p>
+
+              {/* Foundation branding */}
+              <div className="mt-7">
+                <p className="text-xs sm:text-sm font-extrabold tracking-widest text-yellow-300 uppercase">
                   Charlie Parker C.
                 </p>
-                <p className="text-[9px] sm:text-xs font-semibold tracking-[0.15em] sm:tracking-[0.2em] text-white uppercase mt-1">
+                <p className="mt-1 text-[10px] sm:text-xs font-semibold tracking-[0.2em] text-white uppercase">
                   Global Foundation
                 </p>
               </div>
+
+              {/* Donate button */}
+              <div className="mt-7">
+                <Link to="/donate">
+                  <button
+                    type="button"
+                    className="btn btn-secondary px-6 py-3 text-sm font-bold shadow-xl hover:scale-105 transition-transform duration-300"
+                  >
+                    DONATE NOW ❤️
+                  </button>
+                </Link>
+              </div>
             </div>
 
-            {/* Donate Now Button */}
-            <Link to="/donate" className="shrink-0">
-              <button
-                type="button"
-                className="btn btn-secondary text-xs sm:text-sm px-4 sm:px-5 py-2 sm:py-3 hover:scale-105 transition-transform duration-300 shadow-xl"
+            {/* Right: Rounded photograph */}
+            <div className="relative w-full max-w-[520px] mx-auto lg:ml-auto">
+              <div className="absolute -inset-2 sm:-inset-3 rounded-[30px] sm:rounded-[45px] bg-gradient-to-br from-yellow-300 via-orange-400 to-purple-500 opacity-90 blur-[1px]" />
+
+              <div className="relative overflow-hidden rounded-[26px] sm:rounded-[40px] border-[4px] sm:border-[6px] border-white/20 bg-[#17112f] shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                <img
+                  src={Photo34}
+                  alt="Charlie Parker C. Global Foundation - Happy New Year 2027"
+                  className="block w-full aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] object-cover"
+                />
+              </div>
+
+              <div className="absolute -top-5 -right-3 sm:-right-5 rounded-full bg-gradient-to-br from-yellow-300 to-yellow-600 h-12 w-12 sm:h-16 sm:w-16 flex items-center justify-center text-2xl sm:text-3xl shadow-xl newyear-float">
+                ✨
+              </div>
+
+              <div
+                className="absolute -bottom-4 -left-3 sm:-left-5 rounded-full bg-gradient-to-br from-red-500 to-red-800 h-11 w-11 sm:h-14 sm:w-14 flex items-center justify-center text-xl sm:text-2xl shadow-xl newyear-float"
+                style={{ animationDelay: "1s" }}
               >
-                DONATE NOW ❤️
-              </button>
-            </Link>
+                🎉
+              </div>
+            </div>
+          </div>
+
+          {/* ── New Year Cards ── */}
+          <div className="relative z-10 mx-auto max-w-[1350px] mt-16 sm:mt-20">
+            <div className="text-center mb-9">
+              <span className="inline-flex rounded-full border border-yellow-300/40 bg-yellow-400/10 px-4 py-2 text-[10px] sm:text-xs font-extrabold tracking-[0.2em] text-yellow-200 uppercase">
+                ✨ Our New Year Wishes ✨
+              </span>
+
+              <h2 className="mt-4 text-2xl sm:text-3xl lg:text-4xl font-black text-white">
+                Make 2027 <span className="text-[#FFD700]">Meaningful</span>
+              </h2>
+
+              <p className="mt-3 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed text-white/80">
+                A new year brings new opportunities to spread kindness, uplift
+                lives and create lasting positive change.
+              </p>
+            </div>
+
+            {/* Responsive card grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+              {/* Card 1 */}
+              <div className="newyear-card relative overflow-hidden rounded-2xl border border-yellow-300/40 bg-[#24194a]/80 backdrop-blur-md p-6 sm:p-7 shadow-xl">
+                <div className="absolute -top-8 -right-8 h-24 w-24 rounded-full bg-yellow-400/10 blur-xl" />
+
+                <div className="relative flex justify-between items-center gap-3">
+                  <div className="h-14 w-14 rounded-2xl bg-yellow-400/15 border border-yellow-300/30 flex items-center justify-center text-3xl">
+                    💛
+                  </div>
+                  <span className="rounded-full border border-yellow-300/40 bg-yellow-400/10 px-3 py-1.5 text-[10px] font-extrabold tracking-wider text-yellow-200">
+                    HOPE
+                  </span>
+                </div>
+
+                <h3 className="mt-6 text-xl font-extrabold text-yellow-200">
+                  Renewed Hope
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
+                  May 2027 bring fresh beginnings, renewed strength, greater
+                  opportunities and beautiful reasons to smile.
+                </p>
+
+                <div className="mt-5 h-1 w-14 rounded-full bg-yellow-400" />
+                <span className="absolute bottom-5 right-5 text-2xl newyear-float">
+                  ✨
+                </span>
+              </div>
+
+              {/* Card 2 */}
+              <div className="newyear-card relative overflow-hidden rounded-2xl border border-purple-300/40 bg-[#24194a]/80 backdrop-blur-md p-6 sm:p-7 shadow-xl">
+                <div className="absolute -top-8 -right-8 h-24 w-24 rounded-full bg-purple-400/10 blur-xl" />
+
+                <div className="relative flex justify-between items-center gap-3">
+                  <div className="h-14 w-14 rounded-2xl bg-purple-400/15 border border-purple-300/30 flex items-center justify-center text-3xl">
+                    🤝
+                  </div>
+                  <span className="rounded-full border border-purple-300/40 bg-purple-400/10 px-3 py-1.5 text-[10px] font-extrabold tracking-wider text-purple-200">
+                    UNITY
+                  </span>
+                </div>
+
+                <h3 className="mt-6 text-xl font-extrabold text-purple-200">
+                  Stronger Together
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
+                  Let us continue to stand together, support one another and
+                  build stronger, healthier and more caring communities.
+                </p>
+
+                <div className="mt-5 h-1 w-14 rounded-full bg-purple-400" />
+                <span
+                  className="absolute bottom-5 right-5 text-2xl newyear-float"
+                  style={{ animationDelay: "1s" }}
+                >
+                  ⭐
+                </span>
+              </div>
+
+              {/* Card 3 */}
+              <div className="newyear-card relative overflow-hidden rounded-2xl border border-orange-300/40 bg-[#24194a]/80 backdrop-blur-md p-6 sm:p-7 shadow-xl">
+                <div className="absolute -top-8 -right-8 h-24 w-24 rounded-full bg-orange-400/10 blur-xl" />
+
+                <div className="relative flex justify-between items-center gap-3">
+                  <div className="h-14 w-14 rounded-2xl bg-orange-400/15 border border-orange-300/30 flex items-center justify-center text-3xl">
+                    ❤️
+                  </div>
+                  <span className="rounded-full border border-orange-300/40 bg-orange-400/10 px-3 py-1.5 text-[10px] font-extrabold tracking-wider text-orange-200">
+                    KINDNESS
+                  </span>
+                </div>
+
+                <h3 className="mt-6 text-xl font-extrabold text-orange-200">
+                  A Heart for Giving
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-white/80">
+                  Every act of kindness matters. Together, we can bring hope,
+                  provide support and transform vulnerable lives.
+                </p>
+
+                <div className="mt-5 h-1 w-14 rounded-full bg-orange-400" />
+                <span
+                  className="absolute bottom-5 right-5 text-2xl newyear-float"
+                  style={{ animationDelay: "1.5s" }}
+                >
+                  🎉
+                </span>
+              </div>
+            </div>
+
+            {/* ── Animated New Year Badges ── */}
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+              <span className="newyear-pulse rounded-full border border-yellow-300/50 bg-yellow-400/15 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-yellow-100">
+                ✨ NEW BEGINNINGS
+              </span>
+
+              <span className="newyear-float rounded-full border border-purple-300/50 bg-purple-400/15 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-purple-100">
+                🎊 GREATER POSSIBILITIES
+              </span>
+
+              <span className="newyear-pulse rounded-full border border-orange-300/50 bg-orange-400/15 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-orange-100">
+                ❤️ LASTING IMPACT
+              </span>
+
+              <span className="newyear-float rounded-full border border-red-300/50 bg-red-400/15 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-red-100">
+                🎉 HAPPY 2027!
+              </span>
+            </div>
+          </div>
+
+          {/* Bottom decorative message */}
+          <div className="relative z-10 mt-12 pt-5 border-t border-white/20 text-center">
+            <p className="text-xs sm:text-sm md:text-base font-semibold text-white/90">
+              <span className="text-yellow-300">✦</span>
+              Wishing you a beautiful, blessed and prosperous 2027!
+              <span className="text-yellow-300">✦</span>
+            </p>
           </div>
         </section>
 
